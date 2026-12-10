@@ -1,12 +1,17 @@
 
+/* Supabase Configuration */
 
 window.TA3LEEM_CONFIG = {
   supabaseUrl: 'https://eqxodeqmbtguipumawyi.supabase.co',
- supabaseAnonKey: 'sb_publishable_CvLPG7EQY3WpbX-fpmfeig_ZeTUmmWk',
+
+  supabaseAnonKey: 'sb_publishable_CvLPG7EQY3WpbX-fpmfeig_ZeTUmmWk',
+
   developerEmail: 'haider.a.h.g.1@gmail.com',
+
   appName: 'تَعْليم',
   gradeLabel: 'الصف الثاني الإعدادي · 2026/2027',
   dailyGoal: 10,
+
   subjects: [
     { id: 'arabic', name: 'اللغة العربية', short: 'عربي', icon: '✍️', color: '#286C59', art: 'arabic-cover.svg', gallery: ['arabic-scene-01.webp'], tint: '#E5F2E9' },
     { id: 'science', name: 'العلوم', short: 'علوم', icon: '⚗️', color: '#247E83', art: 'science-cover.svg', gallery: ['science-scene-01.webp','science-scene-02.webp'], tint: '#E2F3F1' },
