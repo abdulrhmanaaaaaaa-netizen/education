@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="الوحدة الثالثة: علم وقيم">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E7F1E8"/><stop offset="1" stop-color="#fff"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#203E35" flood-opacity=".12"/></filter></defs>
+<rect width="1000" height="560" rx="42" fill="url(#g)"/><circle cx="145" cy="95" r="85" fill="#E5B85C" opacity=".15"/><circle cx="880" cy="455" r="115" fill="#287C6B" opacity=".09"/>
+<path d="M0 445 Q220 390 430 460 T1000 430 V560 H0Z" fill="#287C6B" opacity=".08"/>
+<g filter="url(#s)"><rect x="110" y="100" width="315" height="330" rx="32" fill="#fff" opacity=".75"/><rect x="138" y="132" width="260" height="18" rx="9" fill="#E5B85C" opacity=".85"/><rect x="138" y="174" width="185" height="12" rx="6" fill="#287C6B" opacity=".35"/><rect x="138" y="203" width="220" height="12" rx="6" fill="#287C6B" opacity=".25"/><rect x="138" y="232" width="160" height="12" rx="6" fill="#287C6B" opacity=".25"/><rect x="138" y="285" width="235" height="110" rx="20" fill="#E7F1E8"/></g>
+<g><path d="M520 110 Q650 50 735 150 L700 300 Q620 390 500 315 Z" fill="#6C9AB0" opacity=".18"/><path d="M575 115 L735 255 L575 380 L415 255 Z" fill="none" stroke="#287C6B" stroke-width="9"/><path d="M445 255 Q575 150 705 255 Q575 360 445 255Z" fill="#E5B85C" opacity=".55"/><path d="M575 175 L575 335" stroke="#203E35" stroke-width="8" stroke-linecap="round"/></g><g><rect x="80" y="480" width="240" height="10" rx="5" fill="#287C6B" opacity=".2"/><rect x="80" y="505" width="165" height="8" rx="4" fill="#E5B85C" opacity=".42"/></g>
+<text x="865" y="95" text-anchor="end" font-size="27" fill="#287C6B" font-weight="700" font-family="Arial, sans-serif">اللغة العربية</text>
+<text x="865" y="485" text-anchor="end" font-size="31" fill="#203E35" font-weight="800" font-family="Arial, sans-serif">الوحدة الثالثة: علم وقيم</text>
+<text x="865" y="525" text-anchor="end" font-size="18" fill="#203E35" opacity=".65" font-family="Arial, sans-serif">اقرأ الدرس، راجع المفردات، ثم اختبر فهمك.</text>
+</svg>
