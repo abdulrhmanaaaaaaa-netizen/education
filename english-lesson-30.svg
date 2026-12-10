@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Lesson 6: Come Explore with Us!">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EAEFFE"/><stop offset="1" stop-color="#fff"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#293C6C" flood-opacity=".12"/></filter></defs>
+<rect width="1000" height="560" rx="42" fill="url(#g)"/><circle cx="145" cy="95" r="85" fill="#9A8DDD" opacity=".15"/><circle cx="880" cy="455" r="115" fill="#5669AA" opacity=".09"/>
+<path d="M0 445 Q220 390 430 460 T1000 430 V560 H0Z" fill="#5669AA" opacity=".08"/>
+<g filter="url(#s)"><rect x="110" y="100" width="315" height="330" rx="32" fill="#fff" opacity=".75"/><rect x="138" y="132" width="260" height="18" rx="9" fill="#9A8DDD" opacity=".85"/><rect x="138" y="174" width="185" height="12" rx="6" fill="#5669AA" opacity=".35"/><rect x="138" y="203" width="220" height="12" rx="6" fill="#5669AA" opacity=".25"/><rect x="138" y="232" width="160" height="12" rx="6" fill="#5669AA" opacity=".25"/><rect x="138" y="285" width="235" height="110" rx="20" fill="#EAEFFE"/></g>
+<g><circle cx="600" cy="245" r="155" fill="#9A8DDD" opacity=".18"/><rect x="460" y="120" width="280" height="230" rx="36" fill="none" stroke="#5669AA" stroke-width="12"/><path d="M520 350 L495 400 L565 355" fill="#5669AA"/><text x="600" y="270" text-anchor="middle" font-size="130" font-weight="800" fill="#293C6C" font-family="Arial">ABC</text></g><g><rect x="80" y="480" width="240" height="10" rx="5" fill="#5669AA" opacity=".2"/><rect x="80" y="505" width="165" height="8" rx="4" fill="#9A8DDD" opacity=".42"/></g>
+<text x="865" y="95" text-anchor="end" font-size="27" fill="#5669AA" font-weight="700" font-family="Arial, sans-serif">اللغة الإنجليزية</text>
+<text x="865" y="485" text-anchor="end" font-size="31" fill="#293C6C" font-weight="800" font-family="Arial, sans-serif">Lesson 6: Come Explore with Us!</text>
+<text x="865" y="525" text-anchor="end" font-size="18" fill="#293C6C" opacity=".65" font-family="Arial, sans-serif">Unit 5: Around the World</text>
+</svg>
