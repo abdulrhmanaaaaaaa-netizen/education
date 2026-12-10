@@ -1,9 +1,8 @@
-/* إعدادات منصة تعليم.
-   Supabase URL يمكن تغييره حسب مشروعك. المفتاح هنا Publishable/anon فقط، وليس service_role.
-*/
+
+
 window.TA3LEEM_CONFIG = {
-  supabaseUrl: 'https://okarfvmvlnvepychdbgv.supabase.co',
-  supabaseAnonKey: 'PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE',
+  supabaseUrl: 'https://eqxodeqmbtguipumawyi.supabase.co',
+ supabaseAnonKey: 'sb_publishable_CvLPG7EQY3WpbX-fpmfeig_ZeTUmmWk',
   developerEmail: 'haider.a.h.g.1@gmail.com',
   appName: 'تَعْليم',
   gradeLabel: 'الصف الثاني الإعدادي · 2026/2027',
